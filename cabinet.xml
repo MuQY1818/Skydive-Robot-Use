@@ -1,0 +1,31 @@
+<worldbody>
+  <body name="cabinet" pos="0 .175 0">
+    <geom type="box" pos=".026 .094 .012" size=".16 .085 .012" material="steel"/>
+    <geom type="box" pos=".026 .174 .092" size=".16 .007 .08" material="steel"/>
+    <geom type="box" pos="-.128 .092 .09" size=".006 .083 .079" material="steel"/>
+    <geom type="box" pos=".154 .091 .09" size=".032 .089 .079" material="steel"/>
+    <geom type="box" pos=".026 .085 .173" size=".16 .096 .009" material="steel"/>
+    <geom type="box" pos=".154 -.003 .09" size=".03 .004 .076" material="bezel"/>
+    <geom type="box" pos=".154 -.008 .14" size=".026 .001 .015" rgba=".015 .045 .055 1"/>
+    <geom type="cylinder" pos=".154 -.013 .046" euler="1.5708 0 0" size=".018 .008" material="silver"/>
+    <geom type="cylinder" pos=".154 -.021 .046" euler="1.5708 0 0" size=".015 .001" material="bezel"/>
+    <geom type="box" pos=".154 -.022 .057" size=".001 .001 .004" material="silver"/>
+    <geom type="cylinder" pos="0 .086 .027" size=".076 .003" rgba=".67 .78 .79 1"/>
+    <geom type="cylinder" pos="0 .086 .053" size=".042 .023" rgba=".88 .39 .15 1"/>
+    <geom type="cylinder" pos="0 .086 .076" size=".045 .004" rgba=".97 .82 .55 1"/>
+    <body name="door" pos="-.12 0 0">
+      <joint name="hinge" type="hinge" axis="0 0 -1" range="0 1.83" damping=".045" frictionloss=".026" armature=".002" solreflimit=".005 1"/>
+      <geom name="door_panel" type="box" pos=".119 0 .087" size=".119 .007 .075" mass=".23" rgba=".03 .065 .105 .76"/>
+      <geom type="box" pos=".119 -.007 .151" size=".119 .004 .011" mass=".01" material="bezel"/>
+      <geom type="box" pos=".119 -.007 .023" size=".119 .004 .011" mass=".01" material="bezel"/>
+      <geom type="box" pos=".013 -.007 .087" size=".013 .004 .053" mass=".01" material="bezel"/>
+      <geom type="box" pos=".198 -.007 .087" size=".04 .004 .053" mass=".01" material="bezel"/>
+      <geom type="cylinder" pos="0 0 .039" size=".007 .022" mass=".01" material="steel"/>
+      <geom type="cylinder" pos="0 0 .137" size=".007 .022" mass=".01" material="steel"/>
+      <geom type="box" pos=".18 -.04 .042" size=".017 .04 .009" mass=".012" material="steel"/>
+      <geom type="box" pos=".18 -.052 .151" size=".045 .044 .009" mass=".02" material="steel"/>
+      <geom name="handle" type="box" pos=".18 -.08 .095" size=".013 .014 .062" mass=".04" material="silver" friction="1.5 .005 .0001" solref=".006 1" solimp=".95 .99 .001"/>
+      <geom type="box" pos=".18 -.094 .09" size=".011 .0003 .051" mass="0" contype="0" conaffinity="0" rgba=".45 .52 .58 1"/>
+    </body>
+  </body>
+</worldbody>

@@ -1,0 +1,12 @@
+Skydive-Robot-Use
+
+The Franka Emika Panda model in panda.xml and all mesh files in assets/
+are distributed unchanged from Google DeepMind's MuJoCo Menagerie,
+under Apache License 2.0 (see licenses/PANDA_LICENSE).
+https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/franka_emika_panda
+
+The model derives from Franka Emika's franka_description.
+https://github.com/frankaemika/franka_ros/tree/develop/franka_description
+
+The simulator composes the scene and adjusts placement, cameras, contact
+and actuator settings in memory. These changes live in panda_table.py.

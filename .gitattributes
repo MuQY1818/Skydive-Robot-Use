@@ -1,0 +1,5 @@
+*.py text eol=lf
+*.command text eol=lf
+*.obj -text linguist-vendored
+*.stl binary linguist-vendored
+panda.xml -text linguist-vendored
